@@ -1,87 +1,148 @@
-# Buster-Launcher
-Buster Launcher is a modern, lightweight, cross-platform game library and launcher designed to organize, manage, and enhance your gaming experience. Built with C++ and Qt 6 for Windows, with a future Android version planned using Kotlin.
-Buster Launcher
+# Buster Launcher
 
-Your games. Your library. Your experience.
+**Your games. Your library. Your experience.**
 
-Buster Launcher is a modern game library and launcher designed to bring your games, collections, statistics, and gaming tools together in one place.
+Buster Launcher es una aplicación moderna y ligera de gestión y lanzamiento de videojuegos. Construida con C++ y Qt 6 para Windows 10/11, con una futura versión Android en Kotlin + Jetpack Compose.
 
-The project aims to provide a clean, customizable, lightweight, and feature-rich experience, with a strong focus on performance, privacy, and local data management.
+---
 
-Features
+## Características Planificadas
 
-- Game Library: Organize and manage games from different platforms.
-- Game Launcher: Launch installed games from one unified interface.
-- Custom Collections: Create collections, favorites, and personalized categories.
-- Game Profiles: Manage multiple user profiles.
-- Statistics: Track playtime, gaming sessions, and activity.
-- Metadata & Artwork: Manage game descriptions, covers, banners, and other information.
-- Store Integration: Connect with supported gaming platforms.
-- Retro Gaming: Organize and launch games through compatible emulators.
-- Buster Media: Access local music and video.
-- Buster Mods: Organize and manage compatible game modifications.
-- Buster Monitor: Monitor system resources and gaming performance.
-- Buster Boost: Provide performance tools and game-specific configurations.
-- Buster Overlay: Access useful information and controls while gaming.
-- Buster Capture: Capture screenshots and record gameplay where supported.
-- Buster Input: Manage compatible controllers and input configurations.
-- Accessibility: Provide customizable accessibility options.
-- Multilingual Interface: Spanish (Latin America), Spanish (Spain), and English by default.
-- Backup & Transfer: Export, import, and restore local data.
+- **Biblioteca de Juegos**: Organiza y gestiona juegos de diferentes plataformas
+- **Lanzador Unificado**: Lanza tus juegos desde una interfaz centralizada
+- **Colecciones Personalizadas**: Crea colecciones, favoritos y categorías
+- **Perfiles de Usuario**: Gestiona múltiples perfiles
+- **Estadísticas**: Rastrea tiempo de juego, sesiones y actividad
+- **Metadatos y Arte**: Gestiona descripciones, portadas, banners
+- **Integración con Tiendas**: Conecta con plataformas compatibles
+- **Retrogaming**: Organiza y lanza juegos con emuladores
+- **Buster Media**: Reproductor de música y vídeo local
+- **Buster Mods**: Gestiona mods compatibles
+- **Buster Monitor**: Monitorea recursos del sistema
+- **Buster Boost**: Herramientas de rendimiento
+- **Buster Overlay**: Información y controles en juego
+- **Buster Capture**: Capturas y grabación
+- **Buster Input**: Gestión de controles
+- **Accesibilidad**: Opciones personalizables
+- **Multilingüe**: Español (LatAm), Español (España), Inglés
+- **Backup & Transfer**: Exporta, importa y restaura datos
 
-Feature availability depends on the operating system, supported integrations, permissions, and individual games.
+*La disponibilidad de características depende del sistema operativo, integraciones soportadas, permisos y cada juego.*
 
-Platforms
+---
 
-Platform| Technology| Status
-Windows 10/11| C++ and Qt 6| Primary development target
-Android 7.0+| Kotlin and Jetpack Compose| Planned
+## Plataformas
 
-The Windows version will be developed first. Android will be developed as a separate application with its own platform-specific implementation.
+| Plataforma | Tecnología | Estado |
+|------------|-----------|--------|
+| Windows 10/11 | C++ y Qt 6 | Desarrollo principal |
+| Android 7.0+ | Kotlin y Jetpack Compose | Planificado |
 
-Technology Stack
+---
 
-Windows
+## Stack Tecnológico
 
-- C++
+**Windows:**
+- C++17
 - Qt 6
 - SQLite
 - JSON
-- CMake
+- CMake 3.21+
 
-Android (planned)
-
+**Android (planificado):**
 - Kotlin
 - Jetpack Compose
 
-Project Principles
+---
 
-- Modern and minimal interface.
-- Performance and efficient resource usage.
-- No advertisements.
-- No mandatory accounts.
-- No mandatory cloud services.
-- Local-first data storage.
-- User-controlled backups and data transfers.
-- Privacy-focused design.
-- Modular and maintainable architecture.
+## Principios del Proyecto
 
-Project Structure
+- Interfaz moderna y minimalista
+- Rendimiento y uso eficiente de recursos (≤150 MB RAM en reposo)
+- Sin anuncios
+- Sin cuentas obligatorias
+- Sin servicios cloud obligatorios
+- Datos locales primero
+- Backups y transferencias controladas por el usuario
+- Diseño centrado en privacidad
+- Arquitectura modular y mantenible
 
-Buster Launcher is designed around a modular architecture. Its features will be developed progressively, allowing the application to grow without compromising its stability or maintainability.
+---
 
-Development
+## Estructura del Proyecto
 
-The project is currently under development.
+```
+Buster-Launcher/
+├── src/
+│   ├── core/          # Núcleo (módulos, config, DB, logs)
+│   ├── ui/            # Interfaz Qt (ventanas, widgets)
+│   └── modules/       # Módulos de producto
+├── tests/             # Pruebas automatizadas
+├── resources/         # Iconos, temas, traducciones
+├── docs/              # Documentación técnica
+└── CMakeLists.txt     # Configuración de compilación
+```
 
-Development will follow defined phases, starting with the core architecture and Windows application, followed by the library, game management, additional modules, and eventually the Android version.
+---
 
-Features listed in this README represent the project's intended scope and are not necessarily available in the current release.
+## Compilación Rápida
 
-License
+### Windows
 
-The project license has not yet been established.
+```powershell
+cmake --preset windows-msvc
+cmake --build --preset windows-msvc
+```
 
-Disclaimer
+### Linux
 
-Buster Launcher is an independent project. Integrations with third-party platforms, stores, games, and emulators depend on their respective APIs, permissions, and terms of service.
+```bash
+cmake --preset linux-gcc
+cmake --build --preset linux-gcc
+```
+
+Ver [docs/BUILD.md](docs/BUILD.md) para instrucciones detalladas.
+
+---
+
+## Documentación
+
+- [Arquitectura Técnica](docs/ARQUITECTURA.md)
+- [Guía de Compilación](docs/BUILD.md)
+- [ADRs (Decisiones de Arquitectura)](docs/ADR/README.md)
+- [Changelog](CHANGELOG.md)
+- [Contribuir](CONTRIBUTING.md)
+
+---
+
+## Estado del Desarrollo
+
+El proyecto está en **Fase 0 — Preparación**.
+
+Próximos hitos:
+- [x] Estructura del proyecto y build system
+- [x] Núcleo C++ básico
+- [x] Interfaz Qt básica
+- [x] Base de datos SQLite
+- [ ] Pruebas completas
+- [ ] Fase 1 — Fundamentos
+- [ ] Fase 2 — Biblioteca MVP
+
+---
+
+## License
+
+El proyecto aún no tiene una licencia establecida. Se está evaluando entre MIT, Apache 2.0 y GPL v3.
+
+---
+
+## Disclaimer
+
+Buster Launcher es un proyecto independiente. Las integraciones con plataformas de terceros, tiendas, juegos y emuladores dependen de sus respectivas APIs, permisos y términos de servicio.
+
+---
+
+## Contacto
+
+- **Repositorio**: [github.com/alandark835-code/Buster-Launcher](https://github.com/alandark835-code/Buster-Launcher)
+- **Issues**: [GitHub Issues](https://github.com/alandark835-code/Buster-Launcher/issues)

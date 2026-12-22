@@ -1,0 +1,34 @@
+# Buster Launcher - .clang-tidy configuration
+
+Checks: >
+  modernize-*,
+  readability-*,
+  performance-*,
+  cppcoreguidelines-*,
+  -cppcoreguidelines-avoid-magic-numbers,
+  -cppcoreguidelines-pro-bounds-array-to-pointer-decay,
+  -cppcoreguidelines-macro-usage,
+  -readability-magic-numbers
+
+WarningsAsErrors: >
+  modernize-*,
+  readability-*,
+  performance-*
+
+HeaderFilterRegex: "src/.*"
+
+CheckOptions:
+  - key: readability-identifier-naming.NamespaceCase
+    value: 'lower_case'
+  - key: readability-identifier-naming.ClassCase
+    value: 'PascalCase'
+  - key: readability-identifier-naming.StructCase
+    value: 'PascalCase'
+  - key: readability-identifier-naming.FunctionCase
+    value: 'camelBack'
+  - key: readability-identifier-naming.VariableCase
+    value: 'camelBack'
+  - key: readability-identifier-naming.MemberCase
+    value: 'camelBack'
+  - key: readability-identifier-naming.ConstantCase
+    value: 'UPPER_CASE'

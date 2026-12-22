@@ -1,0 +1,13 @@
+#pragma once
+
+#include <QString>
+
+namespace Buster {
+namespace Version {
+
+const QString VERSION = QStringLiteral("@PROJECT_VERSION@");
+const QString BUILD_TIMESTAMP = QStringLiteral("@BUILD_TIMESTAMP@");
+const QString GIT_COMMIT = QStringLiteral("@GIT_COMMIT@");
+
+} // namespace Version
+} // namespace Buster
