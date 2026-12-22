@@ -2,6 +2,8 @@
 
 #include <QWidget>
 
+namespace Buster {
+
 class TopBarWidget : public QWidget
 {
     Q_OBJECT
@@ -12,3 +14,5 @@ public:
 private:
     void setupUI();
 };
+
+}

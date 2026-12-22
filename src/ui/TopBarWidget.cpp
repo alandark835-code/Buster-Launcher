@@ -5,6 +5,8 @@
 #include <QPushButton>
 #include <QLabel>
 
+namespace Buster {
+
 TopBarWidget::TopBarWidget(QWidget *parent) : QWidget(parent)
 {
     setupUI();
@@ -25,7 +27,6 @@ void TopBarWidget::setupUI()
     QHBoxLayout *layout = new QHBoxLayout(this);
     layout->setContentsMargins(10, 5, 10, 5);
 
-    // Search box
     QLineEdit *searchBox = new QLineEdit(this);
     searchBox->setPlaceholderText("Buscar juegos...");
     searchBox->setFixedWidth(300);
@@ -33,7 +34,6 @@ void TopBarWidget::setupUI()
 
     layout->addStretch();
 
-    // Quick action buttons
     QPushButton *profileBtn = new QPushButton("Perfil", this);
     QPushButton *notificationsBtn = new QPushButton("Notificaciones", this);
     QPushButton *themeBtn = new QPushButton("Tema", this);
@@ -41,4 +41,6 @@ void TopBarWidget::setupUI()
     layout->addWidget(profileBtn);
     layout->addWidget(notificationsBtn);
     layout->addWidget(themeBtn);
+}
+
 }

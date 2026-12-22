@@ -3,6 +3,8 @@
 #include <QApplication>
 #include <QFile>
 
+namespace Buster {
+
 ThemeManager::ThemeManager(QObject *parent) : QObject(parent)
 {
 }
@@ -23,7 +25,6 @@ QStringList ThemeManager::availableThemes() const
 
 QString ThemeManager::loadStyleSheet(const QString &themeName) const
 {
-    // Built-in themes
     if (themeName == "dark") {
         return R"(
             QWidget { background-color: #1e1e1e; color: #cccccc; }
@@ -45,4 +46,6 @@ QString ThemeManager::loadStyleSheet(const QString &themeName) const
     }
 
     return {};
+}
+
 }

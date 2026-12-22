@@ -3,6 +3,8 @@
 #include <QWidget>
 #include <QListWidget>
 
+namespace Buster {
+
 class SidebarWidget : public QWidget
 {
     Q_OBJECT
@@ -18,3 +20,5 @@ private:
 
     void setupUI();
 };
+
+}

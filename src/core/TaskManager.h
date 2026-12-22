@@ -4,6 +4,7 @@
 #include <QThread>
 #include <QFuture>
 #include <QFutureWatcher>
+#include <QtConcurrent/QtConcurrentRun>
 #include <functional>
 
 namespace Buster {

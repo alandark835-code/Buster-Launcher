@@ -3,7 +3,7 @@
 #include <QDebug>
 
 #include "ui/MainWindow.h"
-#include "core/Version.h"
+#include "Version.h"
 
 int main(int argc, char *argv[])
 {

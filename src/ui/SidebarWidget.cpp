@@ -4,6 +4,8 @@
 #include <QListWidgetItem>
 #include <QIcon>
 
+namespace Buster {
+
 SidebarWidget::SidebarWidget(QWidget *parent) : QWidget(parent)
 {
     setupUI();
@@ -27,7 +29,6 @@ void SidebarWidget::setupUI()
     m_list = new QListWidget(this);
     m_list->setIconSize(QSize(24, 24));
 
-    // Add navigation items
     m_list->addItem(new QListWidgetItem(QIcon(":/icons/home.png"), "Inicio"));
     m_list->addItem(new QListWidgetItem(QIcon(":/icons/library.png"), "Biblioteca"));
     m_list->addItem(new QListWidgetItem(QIcon(":/icons/discover.png"), "Descubrir"));
@@ -37,4 +38,6 @@ void SidebarWidget::setupUI()
     layout->addWidget(m_list);
 
     connect(m_list, &QListWidget::currentRowChanged, this, &SidebarWidget::sectionChanged);
+}
+
 }

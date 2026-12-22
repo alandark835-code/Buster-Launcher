@@ -3,6 +3,8 @@
 #include <QObject>
 #include <QString>
 
+namespace Buster {
+
 class ThemeManager : public QObject
 {
     Q_OBJECT
@@ -19,3 +21,5 @@ signals:
 private:
     QString loadStyleSheet(const QString &themeName) const;
 };
+
+}

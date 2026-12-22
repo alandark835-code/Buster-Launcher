@@ -6,7 +6,6 @@ add_library(buster_core STATIC
     Logger.cpp
     DatabaseManager.cpp
     TaskManager.cpp
-    Version.cpp
 )
 
 target_include_directories(buster_core PUBLIC

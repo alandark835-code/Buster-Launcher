@@ -34,6 +34,8 @@ set(CMAKE_AUTOUIC ON)
 
 # Include directories
 include_directories(${CMAKE_SOURCE_DIR}/src)
+file(MAKE_DIRECTORY ${CMAKE_BINARY_DIR}/generated)
+include_directories(${CMAKE_BINARY_DIR}/generated)
 
 # Add subdirectories
 add_subdirectory(src/core)
@@ -86,4 +88,3 @@ configure_file(
     ${CMAKE_BINARY_DIR}/generated/Version.h
     @ONLY
 )
-include_directories(${CMAKE_BINARY_DIR}/generated)
