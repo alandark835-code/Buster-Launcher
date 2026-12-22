@@ -4,7 +4,6 @@
 #include <QString>
 #include <QFile>
 #include <QMutex>
-#include <QLogLevel>
 
 namespace Buster {
 

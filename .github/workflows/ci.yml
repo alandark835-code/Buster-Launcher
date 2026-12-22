@@ -24,7 +24,7 @@ jobs:
 
     - name: Configure CMake
       shell: pwsh
-      run: cmake --preset windows-msvc -DCMAKE_PREFIX_PATH="${env:GITHUB_WORKSPACE}/Qt/6.5.0/win64_msvc2019_64"
+      run: cmake --preset windows-msvc -DCMAKE_PREFIX_PATH="${env:GITHUB_WORKSPACE}/Qt/6.5.0/msvc2019_64"
 
     - name: Build
       run: cmake --build --preset windows-msvc --config Release
