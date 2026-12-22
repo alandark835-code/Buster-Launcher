@@ -3,10 +3,7 @@
 find_package(Qt6 REQUIRED COMPONENTS Test)
 
 add_executable(buster_core_tests
-    TestConfigManager.cpp
-    TestDatabaseManager.cpp
-    TestLogger.cpp
-    TestModuleRegistry.cpp
+    TestBusterCore.cpp
 )
 
 target_link_libraries(buster_core_tests PRIVATE
